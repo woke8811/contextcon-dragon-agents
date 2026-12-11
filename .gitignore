@@ -1,0 +1,5 @@
+data/memory_store.json
+data/latest_briefing.json
+__pycache__/
+*.pyc
+.DS_Store

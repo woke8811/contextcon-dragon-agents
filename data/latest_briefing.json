@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-11",
+  "session": "briefing-2026-12-11",
+  "researcher": {
+    "agent": "Researcher",
+    "recalled": [],
+    "picks": [
+      {
+        "symbol": "SHIP",
+        "sector": "Industrials",
+        "price": 55.49,
+        "mom5": -0.04046342728687524,
+        "mom20": 0.2602770838064956,
+        "score": 0.13516814845249103,
+        "headline": "SHIP beats revenue expectations; management raises guidance.",
+        "avoided_sector": false
+      },
+      {
+        "symbol": "INSR",
+        "sector": "Financials",
+        "price": 92.83,
+        "mom5": 0.010229622374578362,
+        "mom20": 0.06297950303446687,
+        "score": 0.04128428626805185,
+        "headline": "INSR faces supply-chain delays in its largest division.",
+        "avoided_sector": false
+      },
+      {
+        "symbol": "SOLR",
+        "sector": "Energy",
+        "price": 45.88,
+        "mom5": -0.0256954767466554,
+        "mom20": 0.06896551724137923,
+        "score": 0.03746433329371723,
+        "headline": "SOLR unveils a new product line aimed at enterprise customers.",
+        "avoided_sector": false
+      }
+    ],
+    "all_scores": [
+      {
+        "symbol": "SHIP",
+        "sector": "Industrials",
+        "price": 55.49,
+        "mom5": -0.04046342728687524,
+        "mom20": 0.2602770838064956,
+        "score": 0.13516814845249103,
+        "headline": "SHIP beats revenue expectations; management raises guidance.",
+        "avoided_sector": false
+      },
+      {
+        "symbol": "INSR",
+        "sector": "Financials",
+        "price": 92.83,
+        "mom5": 0.010229622374578362,
+        "mom20": 0.06297950303446687,
+        "score": 0.04128428626805185,
+        "headline": "INSR faces supply-chain delays in its largest division.",
+        "avoided_sector": false
+      },
+      {
+        "symbol": "SOLR",
+        "sector": "Energy",
+        "price": 45.88,
+        "mom5": -0.0256954767466554,
+        "mom20": 0.06896551724137923,
+        "score": 0.03746433329371723,
+        "headline": "SOLR unveils a new product line aimed at enterprise customers.",
+        "avoided_sector": false
+      },
+      {
+        "symbol": "PHRM",
+        "sector": "Healthcare",
+        "price": 47.1,
+        "mom5": 0.053455602773428756,
+        "mom20": -0.006538704914574867,
+        "score": 0.019918723477367496,
+        "headline": "PHRM reports softer-than-expected orders; shares volatile.",
+        "avoided_sector": false
+      },
+      {
+        "symbol": "RAIL",
+        "sector": "Industrials",
+        "price": 119.51,
+        "mom5": 0.0032740094022833954,
+        "mom20": 0.0007536426059286949,
+        "score": 0.0038747742206878934,
+        "headline": "RAIL unveils a new product line aimed at enterprise customers.",
+        "avoided_sector": false
+      },
+      {
+        "symbol": "HLTH",
+        "sector": "Healthcare",
+        "price": 185.33,
+        "mom5": 0.03739154771900366,
+        "mom20": -0.03226985536003335,
+        "score": -0.0016021972349648866,
+        "headline": "Analysts upgrade HLTH on improving margins.",
+        "avoided_sector": false
+      },
+      {
+        "symbol": "BEAN",
+        "sector": "Consumer",
+        "price": 80.56,
+        "mom5": -0.0060456508328191605,
+        "mom20": -0.005063603803877936,
+        "score": -0.0071365828534514005,
+        "headline": "BEAN unveils a new product line aimed at enterprise customers.",
+        "avoided_sector": false
+      },
+      {
+        "symbol": "BREW",
+        "sector": "Consumer",
+        "price": 141.24,
+        "mom5": -0.008911655322433432,
+        "mom20": -0.02947845804988658,
+        "score": -0.023186312880154616,
+        "headline": "BREW reports softer-than-expected orders; shares volatile.",
+        "avoided_sector": false
+      },
+      {
+        "symbol": "VOLT",
+        "sector": "Energy",
+        "price": 39.14,
+        "mom5": 0.009543461439257106,
+        "mom20": -0.04976936149550859,
+        "score": -0.031105845604093685,
+        "headline": "VOLT unveils a new product line aimed at enterprise customers.",
+        "avoided_sector": false
+      },
+      {
+        "symbol": "DRGN",
+        "sector": "Technology",
+        "price": 193.4,
+        "mom5": -0.05617100190327462,
+        "mom20": -0.053862335502177006,
+        "score": -0.05332351204427477,
+        "headline": "DRGN announces a new buyback program.",
+        "avoided_sector": false
+      },
+      {
+        "symbol": "QNTM",
+        "sector": "Technology",
+        "price": 94.17,
+        "mom5": -0.06149093083516044,
+        "mom20": -0.05980431309904144,
+        "score": -0.054430513484856086,
+        "headline": "QNTM signs a multi-year distribution deal.",
+        "avoided_sector": false
+      },
+      {
+        "symbol": "BANK",
+        "sector": "Financials",
+        "price": 57.5,
+        "mom5": -0.05784040635752907,
+        "mom20": -0.06427990235964198,
+        "score": -0.05680275221850374,
+        "headline": "BANK signs a multi-year distribution deal.",
+        "avoided_sector": false
+      }
+    ],
+    "finding": "[2026-12-11] Researcher: top momentum picks are SHIP (+26.0% 20d, score 0.135), INSR (+6.3% 20d, score 0.041), SOLR (+6.9% 20d, score 0.037)."
+  },
+  "risk": {
+    "agent": "Risk",
+    "recalled": [],
+    "flags": [
+      "DRGN: high risk \u2014 20d vol 2.8%, 60d max drawdown -14.0%",
+      "VOLT: high risk \u2014 20d vol 2.0%, 60d max drawdown -33.5%",
+      "SOLR: high risk \u2014 20d vol 2.6%, 60d max drawdown -13.8%",
+      "PHRM: high risk \u2014 20d vol 2.8%, 60d max drawdown -22.0%",
+      "SHIP: high risk \u2014 20d vol 2.9%, 60d max drawdown -9.9%",
+      "WARNING: pick SHIP is volatile (20d vol 2.9%) \u2014 size it small",
+      "WARNING: pick SOLR is volatile (20d vol 2.6%) \u2014 size it small"
+    ],
+    "prior_flags_recalled": [],
+    "note": "[2026-12-11] Risk: 7 risk flag(s). DRGN: high risk \u2014 20d vol 2.8%, 60d max drawdown -14.0% VOLT: high risk \u2014 20d vol 2.0%, 60d max drawdown -33.5% SOLR: high risk \u2014 20d vol 2.6%, 60d max drawdown -13.8% PHRM: high risk \u2014 20d vol 2.8%, 60d max drawdown -22.0% SHIP: high risk \u2014 20d vol 2.9%, 60d max drawdown -9.9% WARNING: pick SHIP is volatile (20d vol 2.9%) \u2014 size it small WARNING: pick SOLR is volatile (20d vol 2.6%) \u2014 size it small"
+  },
+  "portfolio": {
+    "agent": "Portfolio",
+    "recalled": [],
+    "allocation": {
+      "SHIP": 0.1,
+      "INSR": 0.2,
+      "SOLR": 0.1
+    },
+    "cash": 0.6,
+    "decision": "[2026-12-11] Portfolio: allocation SHIP 10%, INSR 20%, SOLR 10%, cash 60% (max single position 20%)."
+  },
+  "markdown": "# DragonQuant Daily Briefing \u2014 2026-12-11\n\n## Researcher \u2014 top picks\n\n- **SHIP** (Industrials) \u2014 $55.49, 20d +26.0%, 5d -4.0%. SHIP beats revenue expectations; management raises guidance.\n- **INSR** (Financials) \u2014 $92.83, 20d +6.3%, 5d +1.0%. INSR faces supply-chain delays in its largest division.\n- **SOLR** (Energy) \u2014 $45.88, 20d +6.9%, 5d -2.6%. SOLR unveils a new product line aimed at enterprise customers.\n\n## Risk \u2014 flags\n\n- DRGN: high risk \u2014 20d vol 2.8%, 60d max drawdown -14.0%\n- VOLT: high risk \u2014 20d vol 2.0%, 60d max drawdown -33.5%\n- SOLR: high risk \u2014 20d vol 2.6%, 60d max drawdown -13.8%\n- PHRM: high risk \u2014 20d vol 2.8%, 60d max drawdown -22.0%\n- SHIP: high risk \u2014 20d vol 2.9%, 60d max drawdown -9.9%\n- WARNING: pick SHIP is volatile (20d vol 2.9%) \u2014 size it small\n- WARNING: pick SOLR is volatile (20d vol 2.6%) \u2014 size it small\n\n## Portfolio \u2014 allocation\n\n- SHIP: 10%\n- INSR: 20%\n- SOLR: 10%\n- Cash: 60%\n\n## What the team remembered\n\n- First session: nothing to recall yet \u2014 today's findings become tomorrow's memory.\n\n_All prices are synthetic generated data for demo purposes. Not investment advice._",
+  "memories_recalled": 0,
+  "memory_backend": "LocalMemory"
+}
